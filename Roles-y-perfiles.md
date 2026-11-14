@@ -126,12 +126,12 @@ Cada vista muestra el **número de usuarios** que tiene dicha vista.
 
 Tanto desde **usuarios** como desde **gestión de usuarios mejorada**, podremos hacer click en un **usuario**:
 
-<dd><dl>
+<dd><dl><dd><dl>
 <img width="1534" height="818" alt="image" src="https://github.com/user-attachments/assets/a9186cf6-7d13-4732-9381-3be61b5dfd63" />
-</dd></dl>
+</dd></dl></dd></dl>
 
-Al acceder en el usuario, se mostrará lo siguiente:
+Al acceder en el **usuario**, se mostrará lo siguiente:
 
-<dd><dl>
+<dd><dl><dd><dl>
 <img width="1534" height="720" alt="image" src="https://github.com/user-attachments/assets/5bb34290-3002-41a5-bfa5-d34b3e30b747" />
-</dd></dl>
+</dd></dl></dd></dl>
