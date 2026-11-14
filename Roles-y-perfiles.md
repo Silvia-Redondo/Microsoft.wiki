@@ -1,4 +1,4 @@
-# 1.1. Gestión de usuarios
+# Gestión de usuarios
 
 **`1.`** Inicie sesión en **Dynamics 365** y vaya a la aplicación **Centro de administración de Copilot Service**.
 <dl><dd><dl><dd>
