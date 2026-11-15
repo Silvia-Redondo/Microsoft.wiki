@@ -55,26 +55,26 @@ Para ello:
 <br>
 Se muestran todos los usuarios configurados en el <b>Centro de administración de Power Platform</b>.
 En la tabla, aparecen las siguientes columnas por defecto <code>explicar que muestra cada columna</code>:
-<br>
-* Nombre
-<br>
-* Correo electrónico
-<br>
-* Persona
-<br>
-* Colas
-<br>
-* Habilidades
-<br>
-* Límite de conversación activa
-<br>
-* Unidades de capacidad
-<br>
-* Perfiles de capacidad
-<br>
-* Presencia predeterminada
-<br>
 <dl><dd><dl><dd><dl><dd><dl><dd>
+<br>
+* <b>Nombre</b>
+<br>
+* <b>Correo electrónico</b>
+<br>
+* <b>Persona</b>
+<br>
+* <b>Colas</b>
+<br>
+* <b>Habilidades</b>
+<br>
+* <b>Límite de conversación activa</b>
+<br>
+* <b>Unidades de capacidad</b>
+<br>
+* <b>Perfiles de capacidad</b>
+<br>
+* <b>Presencia predeterminada</b>
+<br>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2664f88c-6c9c-4763-94da-c5783f30b538" />
 </dd></dl></dd></dl></dd></dl></dd></dl>
 </details>
