@@ -289,18 +289,13 @@ Actualizar simultáneamente el horario laboral de varios usuarios.
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/c924a868-f399-4a26-8f64-b19dcba335f1" />
 
-* <b>Usuario</b> <i>(Por defecto)</i>
+<details>
+<summary><b>Usuario</b> <i>(Por defecto)</i></summary>
+<br>
 
-* <b>Usuario de la aplicación</b>
-
-* <b>Formulario de usuario-Negocio</b>
-
-* <b>Información</b>
-
-</dd></dl></dd></dl>
-
-<b><code>4.</code></b> Se disponen de las siguientes <b>Pestañas</b>: (<code>explicar cada opción</code>)
-<dd><dl><dd><dl>
+<dd><dl><dd><dl><dd><dl>
+Se disponen de las siguientes <b>Pestañas</b>: (<code>explicar cada opción</code>)
+<dd><dl><dd><dl><dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a6906d52-662f-40f2-a3cf-ec058c5aedae" />
 
 * <b>Resumen</b> <i>(Por defecto)</i>
@@ -316,5 +311,25 @@ Actualizar simultáneamente el horario laboral de varios usuarios.
 * <b>Relacionado</b>
 
 </dd></dl></dd></dl>
+
+</details>
+
+<details>
+<summary><b>Usuario de la aplicación</b></summary>
+<br>
+</details>
+
+<details>
+<summary><b>Formulario de usuario-Negocio</b></summary>
+<br>
+</details>
+
+<details>
+<summary><b>Información</b></summary>
+<br>
+</details>
+
+</dd></dl></dd></dl>
+
 
 </details>
