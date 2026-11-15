@@ -1,39 +1,23 @@
-# Gestión de usuarios
+<details>
+<summary><h1>Gestión de usuarios</h1></summary>
+<br>
 
-**`1.`** Inicie sesión en **Dynamics 365** y vaya a la aplicación **Centro de administración de Copilot Service**.
+<b><code>1.</code></b> Inicie sesión en <b>Dynamics 365</b> y vaya a la aplicación <b>Centro de administración de Copilot Service</b>.
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/4c5b8e09-7721-48a4-9e22-fc584c117c7e" />
 </dd></dl></dd></dl>
 
-**`2.`** En el menú desplegable de la izquierda, en soporte al cliente, seleccione en **Gestión de ususarios**. Desde aquí, podrá ver las siguientes opciones:
-
-<dl><dd><dl><dd><dl><dd><dl><dd> 
-
-* **Usuarios** --> Que pueden acceder a Dynamics 365.
-
-* **Gestión de usuarios mejorada** --> Gestiona atributos clave como habilidades, perfiles de capacidad y colas asociadas para usuarios de forma masiva.
-
-* **Grupos de usuarios (vista previa)** --> Crea grupos de usuarios para organizar a sus miembros por habilidades, idioma, región u otros atributos. Vincula los grupos a colas para dirigir las conversaciones a los usuarios adecuados.
-
-* **Habilidades** --> Crea habilidades y asígnalas a los representantes de atención al cliente. Las habilidades también se pueden asociar a nuevas tareas.
-
-* **Centro de habilidades** --> Gestionar habilidades, escalas de competencia y modelos inteligentes de detección de habilidades.
-
-* **Perfil de capacidad** --> Defina los tipos y la cantidad de trabajo que pueden asumir los representantes. Establecer la capacidad de trabajo puede ayudar a dirigir las tareas entrantes al representante más idóneo.
-
-* **Mapeo de roles y personas** --> Asigne roles a perfiles de usuario para determinar los permisos de usuario para el enrutamiento unificado, los canales en directo y los servicios de representación. Consulte nuestra documentación antes de continuar.
-
-* **Funciones de seguridad** --> Personaliza los roles de usuario para acceder a diferentes tipos de registros.
-
-* **Actualizar horario laboral** --> Actualizar simultáneamente el horario laboral de varios usuarios.
-</dd></dl></dd></dl></dd></dl></dd></dl>
-
+<b><code>2.</code></b> En el menú desplegable de la izquierda, en soporte al cliente, seleccione en <b>Gestión de usuarios</b>. 
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/3ca4bbd6-2c2d-4fc4-bc5a-54113136df20" />
-</dd></dl></dd></dl>
 
-## [NO]Usuarios
+<details>
+<summary>Veamos cada una de las <b>opciones</b>:</summary>
+<br> 
 
+<details>
+<summary><h2>[NO]Usuarios</h2></summary>
+<br>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e01a1c3c-bfbb-4ca0-8661-03443d275207" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2b0deb5c-c562-4585-9386-c6f50750a389" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/cadce556-4a15-4f46-85ab-b350da9ab948" />
@@ -43,89 +27,168 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/c98f83ec-560c-49e8-941c-ff8d9a0aec74" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/c815853c-5775-48ac-8e82-27e5e5370c3b" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/23a50902-d4db-44ae-b9db-4f4e21acdcf2" />
+</details>
 
+<details>
+<summary><h2>Gestión de usuarios mejorada</h2></summary>
+<br>
 
-## Gestión de usuarios mejorada
 Sirve para gestionar en los usuarios de forma masiva:
-* **Habilidades**
-* **Colas**
-* **Perfiles de capacidad**
+* <b>Habilidades</b>
+* <b>Colas</b>
+* <b>Perfiles de capacidad</b>
 
 Para ello: 
 
-**`1.`** En **Gestión de usuarios mejorada**, seleccione en el botón de **administrar**.
+<b><code>1.</code></b> En <b>Gestión de usuarios mejorada</b>, seleccione en el botón de <b>administrar</b>.
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1b94161e-fb41-4017-b6d1-e158b5846192" />
 </dd></dl></dd></dl>
 
-**`2.`** Hay dos **tipos de vista**:
-
-<dl><dd>
-
-* **Usuarios del centro de contacto** _(por defecto)_
-* **Todos los usuarios**
-
-</dd></dl>
+<b><code>2.</code></b> Hay dos <b>tipos de vista</b>:
 
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/46a6ff8c-b3db-46e2-9c00-3cd72e4b5a4f" />
+
+<details>
+<summary><b><code>2.1.</code> Usuarios del centro de contacto</b></summary>
+<br>
+Se muestran todos los usuarios configurados en el <b>Centro de administración de Power Platform</b>.
+<dl><dd><dl><dd><dl><dd><dl><dd>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1e33cadd-711e-4714-8d70-2f6b994f329d" />
+</dd></dl></dd></dl></dd></dl></dd></dl>
+</details>
+
+<details>
+<summary><b><code>2.2.</code> Todos los usuarios</b></summary>
+<br>
+Se muestran <code>Ni idea</code>.
+<dl><dd><dl><dd><dl><dd><dl><dd>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8b3779a0-e23d-4936-b3f6-abda34232215" />
+</dd></dl></dd></dl></dd></dl></dd></dl>
+</details>
+
 </dd></dl></dd></dl>
 
-<dl><dd><dl><dd>
-
-Cada vista muestra el **número de usuarios** que tiene dicha vista.
+Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
 <dl><dd><dl><dd><dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f45ef1e8-ddcc-4f27-8125-ac0352b93b7f" />
 </dd></dl></dd></dl></dd></dl></dd></dl>
 
-**`2.1.`** En la vista **Usuarios del centro de contacto**, se muestran todos los usuarios configurados en el **Centro de administración de Power Platform**.
-<dl><dd><dl><dd><dl><dd><dl><dd>
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1e33cadd-711e-4714-8d70-2f6b994f329d" />
-</dd></dl></dd></dl></dd></dl></dd></dl>
-
-**`2.2.`** En la vista **Todos los usuarios**, se muestran `Ni idea`
-<dl><dd><dl><dd><dl><dd><dl><dd>
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8b3779a0-e23d-4936-b3f6-abda34232215" />
-</dd></dl></dd></dl></dd></dl>
-
-</dd></dl></dd></dl>
-
-**`3.`** Al **seleccionar uno o más usuarios**, podrás:
-* Ver los **usuarios seleccionados**.
-* Limpiar la selección, pulsando en el botón **Limpiar selección**.
+<b><code>3.</code></b> Al <b>seleccionar uno o más usuarios</b>, podrás:
+* Ver los <b>usuarios seleccionados</b>.
+* Limpiar la selección, pulsando en el botón <b>Limpiar selección</b>.
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f267c95b-a88d-45b0-9d86-2c0adf02a80b" />
 </dd></dl></dd></dl>
 
-**`4.`** Una vez seleccionados los usuarios que deseas modificar, haz click en el botón **Actualizar atributos de usuario** y seleccione una de las siguientes opciones:
-
-* **Actualizar habilidades**
-* **Colas de actualización**
-* **Actualizar perfiles de capacidad**
-* **Actualizar límite de conversaciones**
-* **Actualizar horario laboral**
-* **Actualizar la presencia predeterminada**
-
+<b><code>4.</code></b> Una vez seleccionados los usuarios que deseas modificar, haz click en el botón <b>Actualizar atributos de usuario</b> y seleccione una de las siguientes opciones:
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/27c9686e-2536-4fb1-97b2-f269ef7d99e4" />
+
+<details>
+<summary>Veamos cada una de las <b>opciones</b>:</summary>
+<br>
+
+<details>
+<summary><h3>Actualizar habilidades</h3></summary>
+<br>
+Permite añadir, reemplazar o quitar habilidades y niveles de competencia de forma masiva a los usuarios seleccionados.
+</details>
+
+<details>
+<summary><h3>Colas de actualización</h3></summary>
+<br>
+Permite asignar o eliminar usuarios en una o varias colas de atención de manera simultánea.
+</details>
+
+<details>
+<summary><h3>Actualizar perfiles de capacidad</h3></summary>
+<br>
+Permite asociar o desvincular perfiles de capacidad para definir la carga de trabajo que pueden asumir los agentes seleccionados.
+</details>
+
+<details>
+<summary><h3>Actualizar límite de conversaciones</h3></summary>
+<br>
+Permite modificar el número máximo de conversaciones simultáneas que pueden atender los usuarios seleccionados.
+</details>
+
+<details>
+<summary><h3>Actualizar horario laboral</h3></summary>
+<br>
+Permite configurar o cambiar la disponibilidad horaria y turnos de trabajo de varios usuarios a la vez.
+</details>
+
+<details>
+<summary><h3>Actualizar la presencia predeterminada</h3></summary>
+<br>
+Permite establecer el estado de presencia inicial (por ejemplo, Disponible, Ocupado o Ausente) con el que los usuarios inician sesión.
+</details>
+
+</details>
+
 </dd></dl></dd></dl>
 
+</details>
 
-### Actualizar habilidades
+<details>
+<summary><h2>Grupos de usuarios (vista previa)</h2></summary>
+<br>
+Crea grupos de usuarios para organizar a sus miembros por habilidades, idioma, región u otros atributos. Vincula los grupos a colas para dirigir las conversaciones a los usuarios adecuados.
+</details>
 
-### Colas de actualización
+<details>
+<summary><h2>Habilidades</h2></summary>
+<br>
+Crea habilidades y asígnalas a los representantes de atención al cliente. Las habilidades también se pueden asociar a nuevas tareas.
+</details>
 
-### Actualizar perfiles de capacidad
+<details>
+<summary><h2>Centro de habilidades</h2></summary>
+<br>
+Gestionar habilidades, escalas de competencia y modelos inteligentes de detección de habilidades.
+</details>
 
-### Actualizar límite de conversaciones
+<details>
+<summary><h2>Perfil de capacidad</h2></summary>
+<br>
+Defina los tipos y la cantidad de trabajo que pueden asumir los representantes. Establecer la capacidad de trabajo puede ayudar a dirigir las tareas entrantes al representante más idóneo.
+</details>
 
-### Actualizar horario laboral
+<details>
+<summary><h2>Mapeo de roles y personas</h2></summary>
+<br>
+Asigne roles a perfiles de usuario para determinar los permisos de usuario para el enrutamiento unificado, los canales en directo y los servicios de representación. Consulte nuestra documentación antes de continuar.
+</details>
 
-### Actualizar la presencia predeterminada
+<details>
+<summary><h2>Funciones de seguridad</h2></summary>
+<br>
+Personaliza los roles de usuario para acceder a diferentes tipos de registros.
+</details>
 
-# Acceder a un usuario
+<details>
+<summary><h2>Actualizar horario laboral</h2></summary>
+<br>
+Actualizar simultáneamente el horario laboral de varios usuarios.
+</details>
 
-**`1.`** Al seleccionar en el botón de **Administrar** de la sección de **Usuarios**, **Gestión de usuarios mejorada**, o **Actualizar horario laboral** podremos hacer click en un **usuario** para acceder a su configuración:
+</details>
+
+</dd></dl></dd></dl>
+
+</details>
+
+
+
+</dd></dl></dd></dl>
+
+<details>
+<summary><h1>Acceder a un usuario</h1></summary>
+<br>
+
+<b><code>1.</code></b> Al seleccionar en el botón de **Administrar** de la sección de **Usuarios**, **Gestión de usuarios mejorada**, o **Actualizar horario laboral** podremos hacer click en un **usuario** para acceder a su configuración:
 
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/865ea6ec-0f2c-4f8f-b20f-c69aad516572" />
@@ -133,7 +196,7 @@ Cada vista muestra el **número de usuarios** que tiene dicha vista.
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/5bb34290-3002-41a5-bfa5-d34b3e30b747" />
 </dd></dl></dd></dl>
 
-**`2.`** En los **botones** del menu de arriba tenemos:
+<b><code>2.</code></b> En los **botones** del menu de arriba tenemos:
 
 <dd><dl>
 
@@ -164,7 +227,7 @@ Cada vista muestra el **número de usuarios** que tiene dicha vista.
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/97380e87-7f95-403a-92c8-bc4157181fd9" />
 </dd></dl></dd></dl>
 
-**`3.`** Se disponen de las siguientes **Vistas**:
+<b><code>3.</code></b> Se disponen de las siguientes <b>Vistas</b>:
 * **Usuario** _(Por defecto)_
 * **Usuario de la aplicación**
 * **Formulario de usuario-Negocio**
@@ -174,7 +237,7 @@ Cada vista muestra el **número de usuarios** que tiene dicha vista.
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/c924a868-f399-4a26-8f64-b19dcba335f1" />
 </dd></dl></dd></dl>
 
-**`4.`** Se disponen de las siguientes **Pestañas**:
+<b><code>4.</code></b> Se disponen de las siguientes <b>Pestañas</b>:
 * **Resumen** _(Por defecto)_
 * **Detalles**
 * **Administración**
@@ -185,3 +248,5 @@ Cada vista muestra el **número de usuarios** que tiene dicha vista.
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a6906d52-662f-40f2-a3cf-ec058c5aedae" />
 </dd></dl></dd></dl>
+
+</details>
