@@ -9,23 +9,23 @@
 
 <dl><dd><dl><dd><dl><dd><dl><dd> 
 
-* **Usuarios** > Que pueden acceder a Dynamics 365.
+* **Usuarios** --> Que pueden acceder a Dynamics 365.
 
-* **Gestión de usuarios mejorada** > Gestiona atributos clave como habilidades, perfiles de capacidad y colas asociadas para usuarios de forma masiva.
+* **Gestión de usuarios mejorada** --> Gestiona atributos clave como habilidades, perfiles de capacidad y colas asociadas para usuarios de forma masiva.
 
-* **Grupos de usuarios (vista previa)** > Crea grupos de usuarios para organizar a sus miembros por habilidades, idioma, región u otros atributos. Vincula los grupos a colas para dirigir las conversaciones a los usuarios adecuados.
+* **Grupos de usuarios (vista previa)** --> Crea grupos de usuarios para organizar a sus miembros por habilidades, idioma, región u otros atributos. Vincula los grupos a colas para dirigir las conversaciones a los usuarios adecuados.
 
-* **Habilidades** > Crea habilidades y asígnalas a los representantes de atención al cliente. Las habilidades también se pueden asociar a nuevas tareas.
+* **Habilidades** --> Crea habilidades y asígnalas a los representantes de atención al cliente. Las habilidades también se pueden asociar a nuevas tareas.
 
-* **Centro de habilidades** > Gestionar habilidades, escalas de competencia y modelos inteligentes de detección de habilidades.
+* **Centro de habilidades** --> Gestionar habilidades, escalas de competencia y modelos inteligentes de detección de habilidades.
 
-* **Perfil de capacidad** > Defina los tipos y la cantidad de trabajo que pueden asumir los representantes. Establecer la capacidad de trabajo puede ayudar a dirigir las tareas entrantes al representante más idóneo.
+* **Perfil de capacidad** --> Defina los tipos y la cantidad de trabajo que pueden asumir los representantes. Establecer la capacidad de trabajo puede ayudar a dirigir las tareas entrantes al representante más idóneo.
 
-* **Mapeo de roles y personas** > Asigne roles a perfiles de usuario para determinar los permisos de usuario para el enrutamiento unificado, los canales en directo y los servicios de representación. Consulte nuestra documentación antes de continuar.
+* **Mapeo de roles y personas** --> Asigne roles a perfiles de usuario para determinar los permisos de usuario para el enrutamiento unificado, los canales en directo y los servicios de representación. Consulte nuestra documentación antes de continuar.
 
-* **Funciones de seguridad** > Personaliza los roles de usuario para acceder a diferentes tipos de registros.
+* **Funciones de seguridad** --> Personaliza los roles de usuario para acceder a diferentes tipos de registros.
 
-* **Actualizar horario laboral** > Actualizar simultáneamente el horario laboral de varios usuarios.
+* **Actualizar horario laboral** --> Actualizar simultáneamente el horario laboral de varios usuarios.
 </dd></dl></dd></dl></dd></dl></dd></dl>
 
 <dl><dd><dl><dd>
