@@ -97,11 +97,17 @@ Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
 
 <b><code>3.</code></b> Los <b>botones</b> del menú de arriba:
 <dl><dd><dl><dd>
+<br>
 * <b>Refrescar</b>
+<br>
 * <b>Actualizar atributos de usuario</b>
+<br>
 * <b>Agregar usuarios</b>
+<br>
 * <b>Ir a la experiencia clásica</b>
+<br>
 * <b>Buscar</b>
+<br>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/0cdf5305-9497-4bac-ad9e-579f3cd54d4a" />
 </dl></dd></dl><dd>
 
@@ -111,6 +117,7 @@ Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f267c95b-a88d-45b0-9d86-2c0adf02a80b" />
 </dd></dl></dd></dl>
+
 * <b>Actualizar atributos de usuario</b>:
 
 > Si no se selecciona ningún usuario, el sistema no hará nada.
