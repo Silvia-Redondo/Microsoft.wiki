@@ -203,7 +203,7 @@ Actualizar simultáneamente el horario laboral de varios usuarios.
 <summary><h1>Acceder a un usuario</h1></summary>
 <br>
 
-<b><code>1.</code></b> Al seleccionar en el botón de <b>Administrar</b> de la sección de <b>Usuarios, **Gestión de usuarios mejorada**, o **Actualizar horario laboral** podremos hacer click en un **usuario** para acceder a su configuración:
+<b><code>1.</code></b> Al seleccionar en el botón de <b>Administrar</b> de la sección de <b>Usuarios</b>, <b>Gestión de usuarios mejorada</b>, o <b>Actualizar horario laboral</b> podremos hacer click en un <b>Usuario</b> para acceder a su configuración:
 
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/865ea6ec-0f2c-4f8f-b20f-c69aad516572" />
@@ -211,57 +211,73 @@ Actualizar simultáneamente el horario laboral de varios usuarios.
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/5bb34290-3002-41a5-bfa5-d34b3e30b747" />
 </dd></dl></dd></dl>
 
-<b><code>2.</code></b> En los **botones** del menu de arriba tenemos:
-
-<dd><dl>
-
-* **Volver**
-* **Abrir una nueva ventana**
-* **Guardar**
-* **Guardar y cerrar**
-* **Nuevo**
-* **Aprobar correo electrónico**
-* **rechazar correo electrónico**
-* **Abrir buzón**
-* **Conectar** --> A otro
-* **Borrar**
-* **Refrescar**
-* **Comprobar accesos**
-* **Reasignar registros**
-* **Unirse a los equipos**
-* **Proceso** --> Proceso de comunicación
-* **Seguir**
-* **Fluir**
-* **Plantilla de Word**
-* **Informe de ejecución** --> Resumen de usuario
-* **_Compartir_** --> _Enlace de correo electrónico_ o _copiar enlace_
-
-</dd></dl>
+<b><code>2.</code></b> En los <b>botones</b> del menu de arriba tenemos: (<code>explicar cada opción</code>)
 
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/97380e87-7f95-403a-92c8-bc4157181fd9" />
+<br>
+* <b>Volver</b>
+<br>
+* <b>Abrir una nueva ventana</b>
+<br>
+* <b>Guardar</b>
+<br>
+* <b>Guardar y cerrar</b>
+<br>
+* <b>Nuevo</b>
+<br>
+* <b>Aprobar correo electrónico</b>
+<br>
+* <b>Rechazar correo electrónico</b>
+<br>
+* <b>Abrir buzón</b>
+<br>
+* <b>Conectar</b> --> A otro
+<br>
+* <b>Borrar</b>
+<br>
+* <b>Refrescar</b>
+<br>
+* <b>Comprobar accesos</b>
+<br>
+* <b>Reasignar registros</b>
+<br>
+* <b>Unirse a los equipos</b>
+<br>
+* <b>Proceso</b> --> Proceso de comunicación
+<br>
+* <b>Seguir</b>
+<br>
+* <b>Fluir</b>
+<br>
+* <b>Plantilla de Word</b>
+<br>
+* <b>Informe de ejecución</b> --> Resumen de usuario
+<br>
+* <b>_Compartir_</b> --> _Enlace de correo electrónico_ o _copiar enlace_
+<br>
 </dd></dl></dd></dl>
 
-<b><code>3.</code></b> Se disponen de las siguientes <b>Vistas</b>:
-* **Usuario** _(Por defecto)_
-* **Usuario de la aplicación**
-* **Formulario de usuario-Negocio**
-* **Información**
-
+<b><code>3.</code></b> Se disponen de las siguientes <b>Vistas</b>: (<code>explicar cada opción</code>)
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/c924a868-f399-4a26-8f64-b19dcba335f1" />
+<br>
+* <b>Usuario</b> _(Por defecto)_
+<br>
+* <b>Usuario de la aplicación</b>
+* <b>Formulario de usuario-Negocio</b>
+* <b>Información</b>
 </dd></dl></dd></dl>
 
-<b><code>4.</code></b> Se disponen de las siguientes <b>Pestañas</b>:
-* **Resumen** _(Por defecto)_
-* **Detalles**
-* **Administración**
-* **Programación**
-* **Omnicanal**
-* **Relacionado**
-
+<b><code>4.</code></b> Se disponen de las siguientes <b>Pestañas</b><code>explicar cada opción</code>:
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a6906d52-662f-40f2-a3cf-ec058c5aedae" />
+* <b>Resumen</b> _(Por defecto)_
+* <b>Detalles</b>
+* <b>Administración</b>
+* <b>Programación</b>
+* <b>Omnicanal</b>
+* <b>Relacionado</b>
 </dd></dl></dd></dl>
 
 </details>
