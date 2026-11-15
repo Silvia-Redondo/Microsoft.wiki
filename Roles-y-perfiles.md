@@ -51,7 +51,7 @@ Para ello:
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/46a6ff8c-b3db-46e2-9c00-3cd72e4b5a4f" />
 
 <details>
-<summary><b><code>2.1.</code> Usuarios del centro de contacto</b></summary>
+<summary><b><code>2.1.</code> Usuarios del centro de contacto</b> _(por defecto)_</summary>
 <br>
 Se muestran todos los usuarios configurados en el <b>Centro de administración de Power Platform</b>.
 En la tabla, aparecen las siguientes columnas por defecto <code>explicar que muestra cada columna</code>:
@@ -90,19 +90,31 @@ Se muestran <code>Ni idea</code>.
 
 </dd></dl></dd></dl>
 
+<dl><dd><dl><dd>
 Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
-<dl><dd><dl><dd><dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f45ef1e8-ddcc-4f27-8125-ac0352b93b7f" />
-</dd></dl></dd></dl></dd></dl></dd></dl>
+</dd></dl></dd></dl>
 
-<b><code>3.</code></b> Al <b>seleccionar uno o más usuarios</b>, podrás:
+<b><code>3.</code></b> Los <b>botones</b> del menú de arriba:
+<dl><dd><dl><dd>
+* <b>Refrescar</b>
+* <b>Actualizar atributos de usuario</b>
+* <b>Agregar usuarios</b>
+* <b>Ir a la experiencia clásica</b>
+* <b>Buscar</b>
+<img width="1529" height="818" alt="image" src="https://github.com/user-attachments/assets/0cdf5305-9497-4bac-ad9e-579f3cd54d4a" />
+</dl></dd></dl><dd>
+
+<b><code>4.</code></b> Al <b>seleccionar uno o más usuarios</b>, podrás:
 * Ver los <b>usuarios seleccionados</b>.
 * Limpiar la selección, pulsando en el botón <b>Limpiar selección</b>.
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f267c95b-a88d-45b0-9d86-2c0adf02a80b" />
 </dd></dl></dd></dl>
+* <b>Actualizar atributos de usuario</b>:
 
-<b><code>4.</code></b> Una vez seleccionados los usuarios que deseas modificar, haz click en el botón <b>Actualizar atributos de usuario</b> y seleccione una de las siguientes opciones:
+> Si no se selecciona ningún usuario, el sistema no hará nada.
+
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/27c9686e-2536-4fb1-97b2-f269ef7d99e4" />
 <br>
@@ -144,6 +156,7 @@ Permite establecer el estado de presencia inicial (por ejemplo, Disponible, Ocup
 </details>
 
 </dd></dl></dd></dl>
+
 
 </details>
 
