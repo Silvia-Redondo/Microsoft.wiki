@@ -102,7 +102,7 @@ Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
 * <b>Agregar usuarios</b>
 * <b>Ir a la experiencia clásica</b>
 * <b>Buscar</b>
-<img width="1529" height="818" alt="image" src="https://github.com/user-attachments/assets/0cdf5305-9497-4bac-ad9e-579f3cd54d4a" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0cdf5305-9497-4bac-ad9e-579f3cd54d4a" />
 </dl></dd></dl><dd>
 
 <b><code>4.</code></b> Al <b>seleccionar uno o más usuarios</b>, podrás:
