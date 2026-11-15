@@ -7,9 +7,9 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/4c5b8e09-7721-48a4-9e22-fc584c117c7e" />
 </dd></dl></dd></dl>
 
-<b><code>2.</code></b> En el menú desplegable de la izquierda, en <b>soporte al cliente</b>, seleccione en <b>Gestión de usuarios</b>. 
+<b><code>2.</code></b> En el menú desplegable de la izquierda, en <b>Soporte al cliente</b>, seleccione en <b>Gestión de usuarios</b>. 
 <dl><dd><dl><dd>
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3ca4bbd6-2c2d-4fc4-bc5a-54113136df20" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/22c2a816-a0ca-4cc3-ba8d-6ef618c24532" />
 
 <details>
 <summary>Veamos cada una de las <b>opciones</b>:</summary>
@@ -105,9 +105,6 @@ Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
 <b><code>4.</code></b> Una vez seleccionados los usuarios que deseas modificar, haz click en el botón <b>Actualizar atributos de usuario</b> y seleccione una de las siguientes opciones:
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/27c9686e-2536-4fb1-97b2-f269ef7d99e4" />
-
-<details>
-<summary>Veamos cada una de las <b>opciones</b>:</summary>
 <br>
 
 <details>
@@ -144,8 +141,6 @@ Permite configurar o cambiar la disponibilidad horaria y turnos de trabajo de va
 <summary><h3>Actualizar la presencia predeterminada</h3></summary>
 <br>
 Permite establecer el estado de presencia inicial (por ejemplo, Disponible, Ocupado o Ausente) con el que los usuarios inician sesión.
-</details>
-
 </details>
 
 </dd></dl></dd></dl>
