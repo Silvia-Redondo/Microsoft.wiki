@@ -294,6 +294,8 @@ Actualizar simultáneamente el horario laboral de varios usuarios.
 <br>
 
 <dd><dl><dd><dl><dd><dl>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6e192b49-693a-4954-941a-99353e3630f4" />
+
 Se disponen de las siguientes <b>Pestañas</b>: (<code>explicar cada opción</code>)
 <dd><dl><dd><dl><dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a6906d52-662f-40f2-a3cf-ec058c5aedae" />
