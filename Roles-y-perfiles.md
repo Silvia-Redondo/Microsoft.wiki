@@ -265,19 +265,27 @@ Actualizar simultáneamente el horario laboral de varios usuarios.
 * <b>Usuario</b> _(Por defecto)_
 <br>
 * <b>Usuario de la aplicación</b>
+<br>
 * <b>Formulario de usuario-Negocio</b>
+<br>
 * <b>Información</b>
 </dd></dl></dd></dl>
 
-<b><code>4.</code></b> Se disponen de las siguientes <b>Pestañas</b><code>explicar cada opción</code>:
+<b><code>4.</code></b> Se disponen de las siguientes <b>Pestañas</b>: (<code>explicar cada opción</code>)
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a6906d52-662f-40f2-a3cf-ec058c5aedae" />
 * <b>Resumen</b> _(Por defecto)_
+<br>
 * <b>Detalles</b>
+<br>
 * <b>Administración</b>
+<br>
 * <b>Programación</b>
+<br>
 * <b>Omnicanal</b>
+<br>
 * <b>Relacionado</b>
+<br>
 </dd></dl></dd></dl>
 
 </details>
