@@ -230,7 +230,7 @@ Actualizar simultáneamente el horario laboral de varios usuarios.
 <summary><h1>Acceder a un usuario</h1></summary>
 <br>
 
-<b><code>1.</code></b> Al seleccionar en el botón de <b>Administrar</b> de la sección de <b>Usuarios</b>, <b>Gestión de usuarios mejorada</b>, o <b>Actualizar horario laboral</b> podremos hacer click en un <b>Usuario</b> para acceder a su configuración:
+<b><code>1.</code></b> En <b>Usuarios</b>, <b>Gestión de usuarios mejorada</b>, o <b>Actualizar horario laboral</b>, al seleccionar en el botón de <b>Administrar</b>, podremos hacer click en un <b>Usuario</b> para acceder a su configuración:
 
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/865ea6ec-0f2c-4f8f-b20f-c69aad516572" />
