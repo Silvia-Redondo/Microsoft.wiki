@@ -51,32 +51,35 @@ Para ello:
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/46a6ff8c-b3db-46e2-9c00-3cd72e4b5a4f" />
 
 <details>
-<summary><b><code>2.1.</code> Usuarios del centro de contacto</b> _(por defecto)_</summary>
+<summary><b><code>2.1.</code> Usuarios del centro de contacto</b> <i>(por defecto)</i></summary>
 <br>
+
+<dl><dd><dl><dd><dl><dd>
 Se muestran todos los usuarios configurados en el <b>Centro de administración de Power Platform</b>.
 En la tabla, aparecen las siguientes columnas por defecto <code>explicar que muestra cada columna</code>:
 <dl><dd><dl><dd><dl><dd><dl><dd>
-<br>
-* <b>Nombre</b>
-<br>
-* <b>Correo electrónico</b>
-<br>
-* <b>Persona</b>
-<br>
-* <b>Colas</b>
-<br>
-* <b>Habilidades</b>
-<br>
-* <b>Límite de conversación activa</b>
-<br>
-* <b>Unidades de capacidad</b>
-<br>
-* <b>Perfiles de capacidad</b>
-<br>
-* <b>Presencia predeterminada</b>
-<br>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2664f88c-6c9c-4763-94da-c5783f30b538" />
+
+* <b>Nombre</b>
+
+* <b>Correo electrónico</b>
+
+* <b>Persona</b>
+
+* <b>Colas</b>
+
+* <b>Habilidades</b>
+
+* <b>Límite de conversación activa</b>
+
+* <b>Unidades de capacidad</b>
+
+* <b>Perfiles de capacidad</b>
+
+* <b>Presencia predeterminada</b>
+
 </dd></dl></dd></dl></dd></dl></dd></dl>
+
 </details>
 
 <details>
@@ -92,23 +95,26 @@ Se muestran <code>Ni idea</code>.
 
 <dl><dd><dl><dd>
 Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
+<dl><dd><dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f45ef1e8-ddcc-4f27-8125-ac0352b93b7f" />
+</dd></dl></dd></dl></dd></dl>
 </dd></dl></dd></dl>
 
 <b><code>3.</code></b> Los <b>botones</b> del menú de arriba:
 <dl><dd><dl><dd>
-<br>
-* <b>Refrescar</b>
-<br>
-* <b>Actualizar atributos de usuario</b>
-<br>
-* <b>Agregar usuarios</b>
-<br>
-* <b>Ir a la experiencia clásica</b>
-<br>
-* <b>Buscar</b>
-<br>
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/0cdf5305-9497-4bac-ad9e-579f3cd54d4a" />
+
+* <b>Refrescar</b>
+
+* <b>Actualizar atributos de usuario</b>
+
+* <b>Agregar usuarios</b>
+
+* <b>Ir a la experiencia clásica</b>
+
+* <b>Buscar</b>
+
 </dl></dd></dl><dd>
 
 <b><code>4.</code></b> Al <b>seleccionar uno o más usuarios</b>, podrás:
@@ -120,9 +126,10 @@ Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
 
 * <b>Actualizar atributos de usuario</b>:
 
+<dl><dd><dl><dd>
+
 > Si no se selecciona ningún usuario, el sistema no hará nada.
 
-<dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/27c9686e-2536-4fb1-97b2-f269ef7d99e4" />
 <br>
 
@@ -235,77 +242,79 @@ Actualizar simultáneamente el horario laboral de varios usuarios.
 
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/97380e87-7f95-403a-92c8-bc4157181fd9" />
-<br>
+
 * <b>Volver</b>
-<br>
+
 * <b>Abrir una nueva ventana</b>
-<br>
+
 * <b>Guardar</b>
-<br>
+
 * <b>Guardar y cerrar</b>
-<br>
+
 * <b>Nuevo</b>
-<br>
+
 * <b>Aprobar correo electrónico</b>
-<br>
+
 * <b>Rechazar correo electrónico</b>
-<br>
+
 * <b>Abrir buzón</b>
-<br>
+
 * <b>Conectar</b> --> A otro
-<br>
+
 * <b>Borrar</b>
-<br>
+
 * <b>Refrescar</b>
-<br>
+
 * <b>Comprobar accesos</b>
-<br>
+
 * <b>Reasignar registros</b>
-<br>
+
 * <b>Unirse a los equipos</b>
-<br>
+
 * <b>Proceso</b> --> Proceso de comunicación
-<br>
+
 * <b>Seguir</b>
-<br>
+
 * <b>Fluir</b>
-<br>
+
 * <b>Plantilla de Word</b>
-<br>
+
 * <b>Informe de ejecución</b> --> Resumen de usuario
-<br>
-* <b>_Compartir_</b> --> _Enlace de correo electrónico_ o _copiar enlace_
-<br>
+
+* <b><i>Compartir</i></b> --> <i>Enlace de correo electrónico</i> o <i>copiar enlace</i>
+
 </dd></dl></dd></dl>
 
 <b><code>3.</code></b> Se disponen de las siguientes <b>Vistas</b>: (<code>explicar cada opción</code>)
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/c924a868-f399-4a26-8f64-b19dcba335f1" />
-<br>
-* <b>Usuario</b> _(Por defecto)_
-<br>
+
+* <b>Usuario</b> <i>(Por defecto)</i>
+
 * <b>Usuario de la aplicación</b>
-<br>
+
 * <b>Formulario de usuario-Negocio</b>
-<br>
+
 * <b>Información</b>
+
 </dd></dl></dd></dl>
 
 <b><code>4.</code></b> Se disponen de las siguientes <b>Pestañas</b>: (<code>explicar cada opción</code>)
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a6906d52-662f-40f2-a3cf-ec058c5aedae" />
-* <b>Resumen</b> _(Por defecto)_
-<br>
+
+* <b>Resumen</b> <i>(Por defecto)</i>
+
 * <b>Detalles</b>
-<br>
+
 * <b>Administración</b>
-<br>
+
 * <b>Programación</b>
-<br>
+
 * <b>Omnicanal</b>
-<br>
+
 * <b>Relacionado</b>
-<br>
+
 </dd></dl></dd></dl>
 
 </details>
