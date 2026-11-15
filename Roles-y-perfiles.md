@@ -7,7 +7,7 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/4c5b8e09-7721-48a4-9e22-fc584c117c7e" />
 </dd></dl></dd></dl>
 
-<b><code>2.</code></b> En el menú desplegable de la izquierda, en soporte al cliente, seleccione en <b>Gestión de usuarios</b>. 
+<b><code>2.</code></b> En el menú desplegable de la izquierda, en <b>soporte al cliente</b>, seleccione en <b>Gestión de usuarios</b>. 
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/3ca4bbd6-2c2d-4fc4-bc5a-54113136df20" />
 
@@ -40,7 +40,7 @@ Sirve para gestionar en los usuarios de forma masiva:
 
 Para ello: 
 
-<b><code>1.</code></b> En <b>Gestión de usuarios mejorada</b>, seleccione en el botón de <b>administrar</b>.
+<b><code>1.</code></b> En <b>Gestión de usuarios mejorada</b>, seleccione en el botón de <b>Administrar</b>.
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1b94161e-fb41-4017-b6d1-e158b5846192" />
 </dd></dl></dd></dl>
@@ -54,8 +54,28 @@ Para ello:
 <summary><b><code>2.1.</code> Usuarios del centro de contacto</b></summary>
 <br>
 Se muestran todos los usuarios configurados en el <b>Centro de administración de Power Platform</b>.
+En la tabla, aparecen las siguientes columnas por defecto <code>explicar que muestra cada columna</code>:
+<br>
+* Nombre
+<br>
+* Correo electrónico
+<br>
+* Persona
+<br>
+* Colas
+<br>
+* Habilidades
+<br>
+* Límite de conversación activa
+<br>
+* Unidades de capacidad
+<br>
+* Perfiles de capacidad
+<br>
+* Presencia predeterminada
+<br>
 <dl><dd><dl><dd><dl><dd><dl><dd>
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1e33cadd-711e-4714-8d70-2f6b994f329d" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2664f88c-6c9c-4763-94da-c5783f30b538" />
 </dd></dl></dd></dl></dd></dl></dd></dl>
 </details>
 
@@ -188,7 +208,7 @@ Actualizar simultáneamente el horario laboral de varios usuarios.
 <summary><h1>Acceder a un usuario</h1></summary>
 <br>
 
-<b><code>1.</code></b> Al seleccionar en el botón de **Administrar** de la sección de **Usuarios**, **Gestión de usuarios mejorada**, o **Actualizar horario laboral** podremos hacer click en un **usuario** para acceder a su configuración:
+<b><code>1.</code></b> Al seleccionar en el botón de <b>Administrar</b> de la sección de <b>Usuarios, **Gestión de usuarios mejorada**, o **Actualizar horario laboral** podremos hacer click en un **usuario** para acceder a su configuración:
 
 <dd><dl><dd><dl>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/865ea6ec-0f2c-4f8f-b20f-c69aad516572" />
