@@ -90,9 +90,9 @@ Cada vista muestra el **número de usuarios** que tiene dicha vista.
 
 </dd></dl></dd></dl>
 
-**`3.`** Al s**eleccionar uno o más usuarios**, podrás:
-* Ver los usuarios seleccionados
-* Limpiar la selección, pulsando en el botón Limpiar selección
+**`3.`** Al **seleccionar uno o más usuarios**, podrás:
+* Ver los **usuarios seleccionados**.
+* Limpiar la selección, pulsando en el botón **Limpiar selección**.
 <dl><dd><dl><dd>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f267c95b-a88d-45b0-9d86-2c0adf02a80b" />
 </dd></dl></dd></dl>
@@ -133,7 +133,7 @@ Cada vista muestra el **número de usuarios** que tiene dicha vista.
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/5bb34290-3002-41a5-bfa5-d34b3e30b747" />
 </dd></dl></dd></dl>
 
-**`2.`** En los botones del menu de arriba tenemos:
+**`2.`** En los **botones** del menu de arriba tenemos:
 
 <dd><dl>
 
@@ -171,7 +171,7 @@ Cada vista muestra el **número de usuarios** que tiene dicha vista.
 * **Información**
 
 <dd><dl><dd><dl>
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2862810c-0e26-4b59-9cfd-54c58d4242bc" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c924a868-f399-4a26-8f64-b19dcba335f1" />
 </dd></dl></dd></dl>
 
 **`4.`** Se disponen de las siguientes **Pestañas**:
@@ -183,5 +183,5 @@ Cada vista muestra el **número de usuarios** que tiene dicha vista.
 * **Relacionado**
 
 <dd><dl><dd><dl>
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ef7417c6-87b4-4e8b-9f24-b83eeaff2750" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a6906d52-662f-40f2-a3cf-ec058c5aedae" />
 </dd></dl></dd></dl>
