@@ -148,7 +148,15 @@ Permite añadir, reemplazar o quitar habilidades y niveles de competencia de for
 * <b>Muy bueno</b>
 * <b>Excelente</b>
 
-<b><code>3.</b></code> Selecciona en <b>Agregar a todos</b> para añadir la habilidad con su competencia a todos los usuarios de la lista o selecciona en <b>Eliminar para todos</b> para quitar la habilidad a todos los usuarios de lista (no es posible asignarlo solo a algunos desde esta configuración). <Indicar como hacerlo>
+<b><code>3.</b></code> Selecciona en:
+
+* <b>Agregar a todos</b> para añadir la habilidad con su competencia a todos los usuarios de la lista 
+* <b>Eliminar para todos</b> para quitar la habilidad a todos los usuarios de lista 
+* <b>Eliminar competencia</b> para quitar la competencia de de la habilidad indicada a todos los usuarios de lista.
+
+Activar o desactivar: seleccione una aptitud en el cuadro Aptitudes y seleccione los puntos suspensivos para seleccionar Activar para todos o Desactivar para todos. Los usuarios con una aptitud desactivada no se tendrán en cuenta durante la asignación si el requisito de aptitud de un elemento de trabajo coincide con la aptitud desactivada.
+
+(No es posible asignarlo solo a algunos desde esta configuración). <Indicar como hacerlo>
 
 Si los usuarios comparten más habilidades con el mismo nivel de competencia, <b>repite este mismo proceso</b>. 
 
@@ -158,9 +166,7 @@ Si los usuarios comparten más habilidades con el mismo nivel de competencia, <b
 
 > <b>Si añades una habilidad con una competencia que ya tiene el usuario</b>, el sistema no lo duplica.
 
-Activar o desactivar: seleccione una aptitud en el cuadro Aptitudes y seleccione los puntos suspensivos para seleccionar Activar para todos o Desactivar para todos. Los usuarios con una aptitud desactivada no se tendrán en cuenta durante la asignación si el requisito de aptitud de un elemento de trabajo coincide con la aptitud desactivada.
 ¿cómo se ve en usuarios que ya tienen actitudes?
-¿Para que sirve eliminar competencia?
 Añadir imágenes.
 
 <b><code>4.</b></code> Selecciona en <b>Guardar</b> para guardar los cambios o en <b>Cerrar</b> para cancelar los cambios.
