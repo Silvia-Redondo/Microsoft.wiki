@@ -160,6 +160,8 @@ Si los usuarios comparten más habilidades con el mismo nivel de competencia, <b
 
 Activar o desactivar: seleccione una aptitud en el cuadro Aptitudes y seleccione los puntos suspensivos para seleccionar Activar para todos o Desactivar para todos. Los usuarios con una aptitud desactivada no se tendrán en cuenta durante la asignación si el requisito de aptitud de un elemento de trabajo coincide con la aptitud desactivada.
 ¿cómo se ve en usuarios que ya tienen actitudes?
+¿Para que sirve eliminar competencia?
+Añadir imágenes.
 
 <b><code>4.</b></code> Selecciona en <b>Guardar</b> para guardar los cambios o en <b>Cerrar</b> para cancelar los cambios.
 
