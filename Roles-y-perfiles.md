@@ -3,12 +3,11 @@
 <br>
 
 <b><code>1.</code></b> Inicie sesión en <b>Dynamics 365</b> y vaya a la aplicación <b>Centro de administración de Copilot Service</b>.
-<dl><dd><dl><dd>
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/4c5b8e09-7721-48a4-9e22-fc584c117c7e" />
-</dd></dl></dd></dl>
 
 <b><code>2.</code></b> En el menú desplegable de la izquierda, en <b>Soporte al cliente</b>, seleccione en <b>Gestión de usuarios</b>. 
-<dl><dd><dl><dd>
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/22c2a816-a0ca-4cc3-ba8d-6ef618c24532" />
 
 <details>
@@ -41,23 +40,22 @@ Sirve para gestionar en los usuarios de forma masiva:
 Para ello: 
 
 <b><code>1.</code></b> En <b>Gestión de usuarios mejorada</b>, seleccione en el botón de <b>Administrar</b>.
-<dl><dd><dl><dd>
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1b94161e-fb41-4017-b6d1-e158b5846192" />
-</dd></dl></dd></dl>
 
 <b><code>2.</code></b> Hay dos <b>tipos de vista</b>:
 
-<dl><dd><dl><dd>
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/46a6ff8c-b3db-46e2-9c00-3cd72e4b5a4f" />
 
 <details>
 <summary><b><code>2.1.</code> Usuarios del centro de contacto</b> <i>(por defecto)</i></summary>
 <br>
 
-<dl><dd><dl><dd><dl><dd>
+
 Se muestran todos los usuarios configurados en el <b>Centro de administración de Power Platform</b>.
 En la tabla, aparecen las siguientes columnas por defecto <code>explicar que muestra cada columna</code>:
-<dl><dd><dl><dd><dl><dd><dl><dd>
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2664f88c-6c9c-4763-94da-c5783f30b538" />
 
 * <b>Nombre</b>
@@ -78,7 +76,7 @@ En la tabla, aparecen las siguientes columnas por defecto <code>explicar que mue
 
 * <b>Presencia predeterminada</b>
 
-</dd></dl></dd></dl></dd></dl></dd></dl>
+
 
 </details>
 
@@ -86,22 +84,18 @@ En la tabla, aparecen las siguientes columnas por defecto <code>explicar que mue
 <summary><b><code>2.2.</code> Todos los usuarios</b></summary>
 <br>
 Se muestran <code>Ni idea</code>.
-<dl><dd><dl><dd><dl><dd><dl><dd>
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/8b3779a0-e23d-4936-b3f6-abda34232215" />
-</dd></dl></dd></dl></dd></dl></dd></dl>
+
 </details>
 
-</dd></dl></dd></dl>
 
-<dl><dd><dl><dd>
+
 Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
-<dl><dd><dl><dd><dl><dd>
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f45ef1e8-ddcc-4f27-8125-ac0352b93b7f" />
-</dd></dl></dd></dl></dd></dl>
-</dd></dl></dd></dl>
 
 <b><code>3.</code></b> Los <b>botones</b> del menú de arriba:
-<dl><dd><dl><dd>
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/0cdf5305-9497-4bac-ad9e-579f3cd54d4a" />
 
@@ -115,18 +109,15 @@ Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
 
 * <b>Buscar</b>
 
-</dl></dd></dl><dd>
 
 <b><code>4.</code></b> Al <b>seleccionar uno o más usuarios</b>, podrás:
 * Ver los <b>usuarios seleccionados</b>.
 * Limpiar la selección, pulsando en el botón <b>Limpiar selección</b>.
-<dl><dd><dl><dd>
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f267c95b-a88d-45b0-9d86-2c0adf02a80b" />
-</dd></dl></dd></dl>
 
 * <b>Actualizar atributos de usuario</b>:
 
-<dl><dd><dl><dd>
 
 > Si no se selecciona ningún usuario, el sistema no hará nada.
 
@@ -136,6 +127,8 @@ Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
 <details>
 <summary><h3>Actualizar habilidades</h3></summary>
 <br>
+
+
 Permite añadir, reemplazar o quitar habilidades y niveles de competencia de forma masiva a los usuarios seleccionados.
 Desde esta pantalla también se visualizan las habilidades que los usuarios ya tenían asignadas anteriormente (si tenían).
 
@@ -156,7 +149,6 @@ Desde esta pantalla también se visualizan las habilidades que los usuarios ya t
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/140e9ef7-6803-44aa-8875-a487b74c0df0" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/d27aa42a-ed25-49f1-b859-4600bc2cc051" />
-
 
 <b><code>3.</b></code> Selecciona en:
 
@@ -189,21 +181,23 @@ Desde esta pantalla también se visualizan las habilidades que los usuarios ya t
 
 Si los usuarios comparten más habilidades con el mismo nivel de competencia, <b>repite este mismo proceso</b>. 
 
-> <b>Si seleccionas más de una habilidad</b>, el sistema bloqueará el cuadro de <b>competencia</b>. Aun así, puedes pulsar en los botones de acción para que el sistema realice su función.
+<b><code>4.</b></code> Selecciona en <b>Guardar</b> para guardar los cambios o en <b>Cerrar</b> para cancelar los cambios.
 
-> <b>Si eliges una competencia sin haber seleccionado ninguna habilidad</b> y pulsas en los botones de acción, el sistema no realizará ninguna acción.
+&#9888; Ten en cuenta lo siguiente:
+
+* <b>Si seleccionas más de una habilidad</b>, el sistema bloqueará el cuadro de <b>competencia</b>. Aun así, puedes pulsar en los botones de acción para que el sistema realice su función.
+
+* <b>Si eliges una competencia sin haber seleccionado ninguna habilidad</b> y pulsas en los botones de acción, el sistema no realizará ninguna acción.
 
 > Si una tarea requiere una habilidad específica, el sistema no asignará esa tarea a los usuarios que tengan esa <b>habilidad marcada como "desactivada"</b>.
 
-> <b>Si uno o más usuarios no tienen la habilidad agregada</b>, y se selecciona en <b>Eliminar para todos</b>, se elimina la habilidad para aquellos usuarios de la lista que sí tienen la habilidad agregado. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad agregada.
+* <b>Si uno o más usuarios no tienen la habilidad agregada</b>, y se selecciona en <b>Eliminar para todos</b>, se elimina la habilidad para aquellos usuarios de la lista que sí tienen la habilidad agregado. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad agregada.
 
-> <b>Si uno o más usuarios tienen la habilidad agregada</b>, y se selecciona en <b>Agregar para todos</b>, se agrega para aquellos usuarios de la lista que no tienen la habilidad agregado. El sistema no hace ninguna acción para los usuarios que sí tenían la habilidad agregada. No lo duplica.
+* <b>Si uno o más usuarios tienen la habilidad agregada</b>, y se selecciona en <b>Agregar para todos</b>, se agrega para aquellos usuarios de la lista que no tienen la habilidad agregado. El sistema no hace ninguna acción para los usuarios que sí tenían la habilidad agregada. No lo duplica.
 
-> <b>Si uno o más usuarios tienen la habilidad activada</b>, y se selecciona en <b>Desactivar</b>, se desactiva la habilidad para aquellos usuarios de la lista que sí tienen la habilidad activada. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad activada.
+* <b>Si uno o más usuarios tienen la habilidad activada</b>, y se selecciona en <b>Desactivar</b>, se desactiva la habilidad para aquellos usuarios de la lista que sí tienen la habilidad activada. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad activada.
 
-> <b>Si uno o más usuarios no tienen la habilidad desactivada</b>, y se selecciona en <b>Activar</b>, se activa la habilidad para aquellos usuarios de la lista que no tienen la habilidad activada. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad activada.
-
-<b><code>4.</b></code> Selecciona en <b>Guardar</b> para guardar los cambios o en <b>Cerrar</b> para cancelar los cambios.
+* <b>Si uno o más usuarios no tienen la habilidad desactivada</b>, y se selecciona en <b>Activar</b>, se activa la habilidad para aquellos usuarios de la lista que no tienen la habilidad activada. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad activada.
 
 </details>
 
@@ -236,9 +230,6 @@ Permite configurar o cambiar la disponibilidad horaria y turnos de trabajo de va
 <br>
 Permite establecer el estado de presencia inicial (por ejemplo, Disponible, Ocupado o Ausente) con el que los usuarios inician sesión.
 </details>
-
-</dd></dl></dd></dl>
-
 
 </details>
 
@@ -286,13 +277,9 @@ Actualizar simultáneamente el horario laboral de varios usuarios.
 
 </details>
 
-</dd></dl></dd></dl>
-
 </details>
 
 
-
-</dd></dl></dd></dl>
 
 <details>
 <summary><h1>Acceder a un usuario</h1></summary>
