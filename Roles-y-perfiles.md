@@ -14,9 +14,12 @@
 <summary>Veamos cada una de las <b>opciones</b>:</summary>
 <br> 
 
+
+
 <details>
 <summary><h2>Usuarios</h2></summary>
 <br>
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e01a1c3c-bfbb-4ca0-8661-03443d275207" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2b0deb5c-c562-4585-9386-c6f50750a389" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/cadce556-4a15-4f46-85ab-b350da9ab948" />
@@ -26,6 +29,7 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/c98f83ec-560c-49e8-941c-ff8d9a0aec74" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/c815853c-5775-48ac-8e82-27e5e5370c3b" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/23a50902-d4db-44ae-b9db-4f4e21acdcf2" />
+
 </details>
 
 <details>
@@ -189,7 +193,7 @@ Si los usuarios comparten más habilidades con el mismo nivel de competencia, <b
 
 * <b>Si eliges una competencia sin haber seleccionado ninguna habilidad</b> y pulsas en los botones de acción, el sistema no realizará ninguna acción.
 
-> Si una tarea requiere una habilidad específica, el sistema no asignará esa tarea a los usuarios que tengan esa <b>habilidad marcada como "desactivada"</b>.
+* Si una tarea requiere una habilidad específica, el sistema no asignará esa tarea a los usuarios que tengan esa <b>habilidad marcada como "desactivada"</b>.
 
 * <b>Si uno o más usuarios no tienen la habilidad agregada</b>, y se selecciona en <b>Eliminar para todos</b>, se elimina la habilidad para aquellos usuarios de la lista que sí tienen la habilidad agregado. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad agregada.
 
@@ -199,7 +203,9 @@ Si los usuarios comparten más habilidades con el mismo nivel de competencia, <b
 
 * <b>Si uno o más usuarios no tienen la habilidad desactivada</b>, y se selecciona en <b>Activar</b>, se activa la habilidad para aquellos usuarios de la lista que no tienen la habilidad activada. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad activada.
 
+
 </details>
+
 
 <details>
 <summary><h3>Colas de actualización</h3></summary>
@@ -275,9 +281,13 @@ Personaliza los roles de usuario para acceder a diferentes tipos de registros.
 Actualizar simultáneamente el horario laboral de varios usuarios.
 </details>
 
+</dl></dd>
 </details>
 
+
 </details>
+
+
 
 
 
