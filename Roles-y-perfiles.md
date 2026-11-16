@@ -16,7 +16,7 @@
 <br> 
 
 <details>
-<summary><h2>[NO]Usuarios</h2></summary>
+<summary><h2>Usuarios</h2></summary>
 <br>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e01a1c3c-bfbb-4ca0-8661-03443d275207" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2b0deb5c-c562-4585-9386-c6f50750a389" />
