@@ -137,6 +137,27 @@ Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
 <summary><h3>Actualizar habilidades</h3></summary>
 <br>
 Permite añadir, reemplazar o quitar habilidades y niveles de competencia de forma masiva a los usuarios seleccionados.
+<b><code>1.</b></code> En el cuadro <b>Habilidades</b>, seleccione la habilidad que deseas agregar. <Indicar donde se crean>
+<b><code>2.</b></code> En el siguiente cuadro, seleccione el <b>Nivel de Competencia</b>:
+* <b>Pobre</b>
+* <b>Suficiente</b>
+* <b>Bueno</b>
+* <b>Muy bueno</b>
+* <b>Excelente</b>
+<b><code>3.</b></code> Selecciona en <b>Agregar a todos</b> para añadir la habilidad con su competencia a todos los usuarios de la lista (no es posible asignarlo solo a algunos desde esta configuración). <Indicar como hacerlo>
+
+> Si los usuarios comparten más habilidades con el mismo nivel de competencia, <b>repite este mismo proceso</b>. 
+> <b><code>4.</b></code> Selecciona en <b>Guardar</b> para guardar los cambios o en <b>Cerrar</b> para cancelar los cambios.
+> <b>Si seleccionas más de una habilidad</b>, el sistema bloqueará el cuadro de <b>competencia</b>. Aun así, puedes pulsar <b>Agregar a todos</b> para asignarlas todas juntas a los usuarios sin competencia.
+> <b>Si eliges una competencia sin haber seleccionado ninguna habilidad</b> y pulsas <b>Agregar a todos</b>, el sistema no realizará ninguna acción.
+> <b>Si añades una habilidad con una competencia que ya tiene el usuario</b>, el sistema no lo duplica.
+
+
+
+3. Seleccione Agregar a todos. 
+La aptitud y competencia seleccionadas se agregan para los usuarios en la lista. Para tener una competencia diferente para las aptitudes, seleccione una aptitud y una competencia a la vez.
+Activar o desactivar: seleccione una aptitud en el cuadro Aptitudes y seleccione los puntos suspensivos para seleccionar Activar para todos o Desactivar para todos. Los usuarios con una aptitud desactivada no se tendrán en cuenta durante la asignación si el requisito de aptitud de un elemento de trabajo coincide con la aptitud desactivada.
+Quitar aptitudes: Para eliminar una aptitud de la lista de usuarios, seleccione la aptitud en el cuadro Aptitudes y seleccione Eliminar de todo. Guarde los cambios. Las aptitudes seleccionadas se eliminan para los usuarios.
 </details>
 
 <details>
