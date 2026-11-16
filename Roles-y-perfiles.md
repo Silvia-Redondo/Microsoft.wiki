@@ -137,10 +137,16 @@ Cada vista muestra el <b>número de usuarios</b> que tiene dicha vista.
 <summary><h3>Actualizar habilidades</h3></summary>
 <br>
 Permite añadir, reemplazar o quitar habilidades y niveles de competencia de forma masiva a los usuarios seleccionados.
+Desde esta pantalla también se visualizan las habilidades que los usuarios ya tenían asignadas anteriormente (si tenían).
 
-<b><code>1.</b></code> En el cuadro <b>Habilidades</b>, seleccione la habilidad que deseas agregar. <Indicar donde se crean>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/57239551-355a-4299-805f-f6f41ee96fb4" />
 
-<b><code>2.</b></code> En el siguiente cuadro, seleccione el <b>Nivel de Competencia</b>:
+<b><code>1.</b></code> En el cuadro <b>Habilidades</b>, seleccione la habilidad que deseas actualizar en los usuarios. <Indicar donde se crean>
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b30c1c6d-e591-4201-8fcc-98d809700ef6" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/cf0f99b7-c6e3-4695-b980-457a916a0566" />
+
+<b><code>2.</b></code> En el siguiente cuadro, seleccione el <b>Nivel de Competencia</b> (no se puede seleccionar más de un nivel de competencia a la vez):
 
 * <b>Pobre</b>
 * <b>Suficiente</b>
@@ -148,26 +154,54 @@ Permite añadir, reemplazar o quitar habilidades y niveles de competencia de for
 * <b>Muy bueno</b>
 * <b>Excelente</b>
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/140e9ef7-6803-44aa-8875-a487b74c0df0" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d27aa42a-ed25-49f1-b859-4600bc2cc051" />
+
+
 <b><code>3.</b></code> Selecciona en:
 
-* <b>Agregar a todos</b> para añadir la habilidad con su competencia a todos los usuarios de la lista 
-* <b>Eliminar para todos</b> para quitar la habilidad a todos los usuarios de lista 
-* <b>Eliminar competencia</b> para quitar la competencia de de la habilidad indicada a todos los usuarios de lista.
+* <b>Agregar a todos</b> para añadir la habilidad con su competencia a todos los usuarios de la lista. (Por defecto, se agregan activadas).
 
-Activar o desactivar: seleccione una aptitud en el cuadro Aptitudes y seleccione los puntos suspensivos para seleccionar Activar para todos o Desactivar para todos. Los usuarios con una aptitud desactivada no se tendrán en cuenta durante la asignación si el requisito de aptitud de un elemento de trabajo coincide con la aptitud desactivada.
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1086dea6-d3ab-4665-a55f-0b2489776b35" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4db73605-5780-4325-b220-665ff5598bd6" />
 
-(No es posible asignarlo solo a algunos desde esta configuración). <Indicar como hacerlo>
+* <b>Eliminar para todos</b> para quitar la habilidad a todos los usuarios de la lista (independientemente de la competencia seleccionada o agregada).
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/355bbff3-17ae-4c73-a89b-6b3f1bed8c2d" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9bdee7b2-c9c6-487b-8998-01e0ec859e36" />
+
+* <b>Activar</b> para activar la habilidad con su competencia a todos los usuarios de la lista (independientemente de la competencia seleccionada o agregada).
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c8989de3-3342-416c-8944-d1d484eb9592" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9db213a7-a89d-4716-af73-8b1a5ac07a7e" />
+
+* <b>Desactivar</b> para desactivar la habilidad con su competencia a todos los usuarios de la lista (independientemente de la competencia seleccionada o agregada)
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9691ca3c-dac0-41d4-a837-b4962f244be7" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0216d53d-66c9-4477-a5ec-d488614c7214" />
+
+* <b>Eliminar competencia</b> para quitar la competencia de la habilidad indicada a todos los usuarios de lista (independientemente de la competencia seleccionada o agregada).
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e33cdbc6-c652-434b-9201-7c225af5fdee" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/38014c1a-b8ae-45fe-8c91-19f0c7e60668" />
+
+(No es posible discriminar usuarios de la lista desde esta configuración). <Indicar como hacerlo>
 
 Si los usuarios comparten más habilidades con el mismo nivel de competencia, <b>repite este mismo proceso</b>. 
 
-> <b>Si seleccionas más de una habilidad</b>, el sistema bloqueará el cuadro de <b>competencia</b>. Aun así, puedes pulsar <b>Agregar a todos</b> para asignarlas todas juntas a los usuarios sin competencia.
+> <b>Si seleccionas más de una habilidad</b>, el sistema bloqueará el cuadro de <b>competencia</b>. Aun así, puedes pulsar en los botones de acción para que el sistema realice su función.
 
-> <b>Si eliges una competencia sin haber seleccionado ninguna habilidad</b> y pulsas <b>Agregar a todos</b>, el sistema no realizará ninguna acción.
+> <b>Si eliges una competencia sin haber seleccionado ninguna habilidad</b> y pulsas en los botones de acción, el sistema no realizará ninguna acción.
 
-> <b>Si añades una habilidad con una competencia que ya tiene el usuario</b>, el sistema no lo duplica.
+> Si una tarea requiere una habilidad específica, el sistema no asignará esa tarea a los usuarios que tengan esa <b>habilidad marcada como "desactivada"</b>.
 
-¿cómo se ve en usuarios que ya tienen actitudes?
-Añadir imágenes.
+> <b>Si uno o más usuarios no tienen la habilidad agregada</b>, y se selecciona en <b>Eliminar para todos</b>, se elimina la habilidad para aquellos usuarios de la lista que sí tienen la habilidad agregado. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad agregada.
+
+> <b>Si uno o más usuarios tienen la habilidad agregada</b>, y se selecciona en <b>Agregar para todos</b>, se agrega para aquellos usuarios de la lista que no tienen la habilidad agregado. El sistema no hace ninguna acción para los usuarios que sí tenían la habilidad agregada. No lo duplica.
+
+> <b>Si uno o más usuarios tienen la habilidad activada</b>, y se selecciona en <b>Desactivar</b>, se desactiva la habilidad para aquellos usuarios de la lista que sí tienen la habilidad activada. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad activada.
+
+> <b>Si uno o más usuarios no tienen la habilidad desactivada</b>, y se selecciona en <b>Activar</b>, se activa la habilidad para aquellos usuarios de la lista que no tienen la habilidad activada. El sistema no hace ninguna acción para los usuarios que no tenían la habilidad activada.
 
 <b><code>4.</b></code> Selecciona en <b>Guardar</b> para guardar los cambios o en <b>Cerrar</b> para cancelar los cambios.
 
